@@ -12,6 +12,8 @@ body {
   line-height: 1.6;
   color: #1a1a1a;
   background: #f4f6f8;
+  background-image: url("../img/clouds.jpg");
+  background-size: cover;
 }
 
 .cv {
@@ -29,7 +31,7 @@ body {
   align-items: flex-start;
   margin-bottom: 2rem;
   padding-bottom: 1.5rem;
-  border-bottom: 2px solid #007854;
+  border-bottom: 2px solid #0142a3;
 }
 
 .cv-photo {
@@ -37,14 +39,14 @@ body {
   height: 140px;
   border-radius: 50%;
   object-fit: cover;
-  border: 3px solid #007854;
+  border: 3px solid #0142a3;
   flex-shrink: 0;
 }
 
 .cv-intro h1 {
   margin: 0 0 0.25rem;
   font-size: 1.75rem;
-  color: #005a3c;
+  color: #001668;
 }
 
 .cv-role {
@@ -59,7 +61,7 @@ body {
 }
 
 .cv-email a {
-  color: #007854;
+  color: #0142a3;
   text-decoration: none;
   font-weight: 600;
 }
@@ -75,7 +77,7 @@ body {
 .cv-section h2 {
   margin: 0 0 0.5rem;
   font-size: 1.1rem;
-  color: #005a3c;
+  color: #001668;
   border-bottom: 1px solid #e0e0e0;
   padding-bottom: 0.25rem;
 }
@@ -94,7 +96,7 @@ body {
   display: inline-block;
   margin-top: 0.5rem;
   padding: 0.6rem 1.2rem;
-  background: #007854;
+  background: #0142a3;
   color: #fff !important;
   text-decoration: none !important;
   border-radius: 6px;
@@ -103,5 +105,5 @@ body {
 }
 
 .btn-contact:hover {
-  background: #005a3c;
+  background: #001668;
 }
